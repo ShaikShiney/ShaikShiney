@@ -30,8 +30,6 @@ I enjoy learning new technologies, solving real-world problems, and writing clea
 
 ## 📊 GitHub Stats
 
-## 📊 GitHub Stats
-
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=ShaikShiney&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShaikShiney&layout=compact&theme=tokyonight&hide_border=true" />
@@ -39,33 +37,4 @@ I enjoy learning new technologies, solving real-world problems, and writing clea
 
 ---
 
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ShaikShiney&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ShaikShiney&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
-
----
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ShaikShiney&theme=tokyo-night" />
-</p>
-
----
-
-## 👀 Profile Views
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=ShaikShiney&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
 ⭐ Thanks for visiting my profile!
