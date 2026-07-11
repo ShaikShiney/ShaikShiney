@@ -1,14 +1,13 @@
-# Hi 👋, I'm Shaik Shiney
+<h1 align="center"># Hi 👋, I'm Shaik Shiney</h1>
 
-### Full Stack Web Developer | Python Programmer
+<h3 align="center">Full Stack Web Developer | Python Programmer</h3> 
 
 ---
 
 ## 👨‍💻 About Me
 
-Aspiring Full Stack Web Developer passionate about building responsive and user-friendly web applications. Skilled in HTML, CSS, JavaScript, React, Python, MySQL, and MongoDB through hands-on projects.
+Aspiring Full Stack Web Developer passionate about building responsive and user-friendly web applications. Skilled in HTML, CSS, JavaScript, React, Python, MySQL, and MongoDB through hands-on projects.I enjoy learning new technologies, solving real-world problems, and writing clean, efficient code. As a fresher, I am eager to contribute, learn from experienced developers, and grow into a successful Software Engineer.
 
-I enjoy learning new technologies, solving real-world problems, and writing clean, efficient code. As a fresher, I am eager to contribute, learn from experienced developers, and grow into a successful Software Engineer.
 ## 🌐 Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shaik-shiney968)
@@ -38,12 +37,5 @@ I enjoy learning new technologies, solving real-world problems, and writing clea
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ShaikShiney&show_icons=true&theme=github_dark&rank_icon=github" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShaikShiney&layout=compact&theme=github_dark" />
-</p>
----
 
 ⭐ Thanks for visiting my profile!
